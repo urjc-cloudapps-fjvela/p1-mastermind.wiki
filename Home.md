@@ -3,7 +3,7 @@ Welcome to the p1-mastermind design!
 https://plantuml-editor.kkeisuke.com/
 
 class Mastermind{
- play()  
+  play()  
 }
 
 class SecretPlayer{
