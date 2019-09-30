@@ -3,6 +3,7 @@ Welcome to the p1-mastermind design!
 https://plantuml-editor.kkeisuke.com/
 
 ```
+@startuml
 class Mastermind{
   play()
 }
@@ -66,4 +67,6 @@ Combination *--> Color
 Combination <|-down- SecretCombination
 Combination <|-down- ProposedCombination
 
-ProposedCombination o--> Result```
+ProposedCombination o--> Result
+@enduml
+```
