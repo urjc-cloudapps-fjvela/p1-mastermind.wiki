@@ -2,13 +2,14 @@ Welcome to the p1-mastermind design!
 
 https://plantuml-editor.kkeisuke.com/
 
+```
 class Mastermind{
-  play()  
+  play()
 }
 
 class SecretPlayer{
   SecretPlayer(ProposedPlayer)
- prepare()  
+  prepare()  
   answer()
   write()
 }
@@ -20,29 +21,34 @@ class ProposedPlayer{
   writeProposedCombinations()
   isWinner()
   isLooser()
-  }
+}
 
 class Combination
+
 enum Color
+
 class SecretCombination{
   SecretCombination() // aleatorio
   calculateResult(ProposedCombination)
   write()
-  }
+}
+
 class ProposedCombination{
   read()
   contains(Color, position)
   contains(Color)
   set(Result)
   isWinner()
-  }
+}
 
 class Result{
   deads
-  damaged
+  damages
   write()
   isWinner()
-  }
+  getDeads()
+  getDamages()
+}
 
 
 Mastermind *--> SecretPlayer
@@ -60,4 +66,4 @@ Combination *--> Color
 Combination <|-down- SecretCombination
 Combination <|-down- ProposedCombination
 
-ProposedCombination o--> Result
+ProposedCombination o--> Result```
